@@ -10,7 +10,7 @@ pip install matplotlib
 
 **Running the Program:**
 
-python gps_racing_game.py
+python GPS_Route_Algorithm.ipynb
 
 Enter starting and ending points using capital letters A through O.
 
